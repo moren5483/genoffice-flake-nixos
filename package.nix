@@ -1,5 +1,5 @@
 let
-  version = "0.14.625";
+  version = "0.14.1121";
 in
 {
   lib,
@@ -7,7 +7,7 @@ in
   fetchurl,
   appimageSrc ? fetchurl {
     url = "https://github.com/genspark-ai/genoffice/releases/download/v${version}/GenOffice-${version}.AppImage";
-    hash = "sha256-yLw9gBGlyeJWUs5U42ToWa7rS9AYvYfc3Ye2vdNY4gQ=";
+    hash = "sha256-q9XZnc/x/HqzVLRHuGmbgP976fYHuasyqXB28JE5U1U=";
   },
 }:
 
